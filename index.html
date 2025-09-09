@@ -3,110 +3,90 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Admission Form 2025</title>
+  <title>Admission Form</title>
   <style>
-body {
-  font-family: 'Poppins', sans-serif;
-  margin: 0;
-  padding: 0;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: radial-gradient(circle at top left, #0f2027, #203a43, #2c5364);
-  color: #fff;
-}
+    body {
+      background: #0f0f1a;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
 
-.container {
-  width: 95%;
-  max-width: 800px;
-  background: rgba(20, 20, 40, 0.9);
-  padding: 30px;
-  border-radius: 16px;
-  border: 1px solid rgba(0,255,255,0.4);
-  box-shadow: 0 0 20px rgba(0,255,255,0.2), inset 0 0 20px rgba(0,255,255,0.1);
-  animation: fadeIn 1s ease-in-out;
-}
+    h1 {
+      text-align: center;
+      font-size: 22px;
+      margin-bottom: 15px;
+      background: linear-gradient(90deg, #00f2fe, #4facfe);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
 
-@keyframes fadeIn {
-  from {opacity:0; transform: scale(0.95);}
-  to {opacity:1; transform: scale(1);}
-}
+    h2 {
+      text-align: center;
+      font-size: 26px;
+      margin-bottom: 10px;
+      color: #00eaff;
+    }
 
-h1 {
-  text-align: center;
-  font-size: 28px;
-  margin-bottom: 15px;
-  background: linear-gradient(90deg, #00f2fe, #4facfe);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
+    p {
+      text-align: center;
+      font-size: 14px;
+      margin-bottom: 20px;
+      opacity: 0.8;
+    }
 
-p {
-  text-align: center;
-  font-size: 14px;
-  margin-bottom: 20px;
-  opacity: 0.8;
-}
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+      color: #00eaff;
+    }
 
-label {
-  display: block;
-  margin-top: 15px;
-  font-weight: 600;
-  color: #00eaff;
-}
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 6px;
+      border: none;
+      border-radius: 8px;
+      background: #1c1c2b;
+      color: #fff;
+      outline: none;
+      box-shadow: 0 0 8px rgba(0,255,255,0.3);
+      transition: all 0.3s ease;
+    }
 
-input, select, textarea {
-  width: 100%;
-  padding: 12px;
-  margin-top: 6px;
-  border: none;
-  border-radius: 8px;
-  background: #1c1c2b;
-  color: #fff;
-  outline: none;
-  box-shadow: 0 0 8px rgba(0,255,255,0.3);
-  transition: all 0.3s ease;
-}
+    input:focus, select:focus, textarea:focus {
+      box-shadow: 0 0 15px rgba(0,255,180,0.8);
+      border: 1px solid rgba(0,255,200,0.8);
+    }
 
-input:focus, select:focus, textarea:focus {
-  box-shadow: 0 0 15px rgba(0,255,180,0.8);
-  border: 1px solid rgba(0,255,200,0.8);
-}
+    button {
+      margin-top: 20px;
+      background: linear-gradient(90deg, #ff0080, #7928ca);
+      color: #fff;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      width: 100%;
+      box-shadow: 0 0 15px rgba(255,0,128,0.6);
+      transition: all 0.3s ease;
+    }
 
-button {
-  margin-top: 20px;
-  background: linear-gradient(90deg, #ff0080, #7928ca);
-  color: #fff;
-  padding: 12px 20px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 16px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  width: 100%;
-  box-shadow: 0 0 15px rgba(255,0,128,0.6);
-  transition: all 0.3s ease;
-}
-
-button:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 25px rgba(255,0,128,0.9);
-}
-
-.preview img {
-  max-width: 120px;
-  margin: 10px 10px 0 0;
-  border-radius: 10px;
-  box-shadow: 0 0 15px rgba(0,255,255,0.7);
-}
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255,0,128,0.9);
+    }
   </style>
-
+</head>
+<body>
   <div class="container">
     <h2>Admission Form</h2>
-    <h1>   Child Rights and You (CRY) — Ward No-31, Prempuri (Jharsa), Sec-32, Gurugram</h1>
+    <h1>Child Rights and You (CRY) — Ward No-31, Prempuri (Jharsa), Sec-32, Gurugram</h1>
     <form id="admissionForm">
       <label>Course Name</label>
       <input type="text" name="course" value="Certificate Course Active Basic in IT (CCAB)" readonly>
@@ -120,7 +100,7 @@ button:hover {
       <label>Student’s Name</label>
       <input type="text" name="studentName" required>
 
-         <label>Date of Birth</label>
+      <label>Date of Birth</label>
       <input type="text" name="dob" placeholder="DD-MM-YYYY" required>
 
       <label>Age</label>
@@ -173,67 +153,58 @@ button:hover {
   </div>
 
   <script>
-    const form=document.getElementById('admissionForm');
-    const msg=document.getElementById('message');
-    const saveLocal=document.getElementById('saveLocal');
-    const photoInput=form.querySelector('input[name="photo"]');
-    const signInput=form.querySelector('input[name="signature"]');
-    const photoPreview=document.getElementById('photoPreview');
-    const signPreview=document.getElementById('signPreview');
+    const form = document.getElementById('admissionForm');
+    const msg = document.getElementById('message');
+    const saveLocal = document.getElementById('saveLocal');
 
-    function showMessage(text,color='green'){msg.textContent=text;msg.style.color=color;}
+    function showMessage(text, color = 'green') {
+      msg.textContent = text;
+      msg.style.color = color;
+    }
 
-    // ✅ Telegram Bot Details (aapka token + chat ID)
+    // ✅ Telegram Bot Details
     const BOT_TOKEN = "8337978674:AAFxij4YhZNei9LtZtugJUG0cdYONH4REuM";
     const CHAT_ID = "6914459035";
 
-    // Preview image
-    function previewImage(input, previewBox){
-      previewBox.innerHTML="";
-      const file=input.files[0];
-      if(file){
-        const img=document.createElement('img');
-        img.src=URL.createObjectURL(file);
-        previewBox.appendChild(img);
-      }
-    }
-    photoInput.addEventListener('change',()=>previewImage(photoInput,photoPreview));
-    signInput.addEventListener('change',()=>previewImage(signInput,signPreview));
-
     // Save application to localStorage
-    function saveApplication(data){
-      const apps=JSON.parse(localStorage.getItem('applications')||'[]');
+    function saveApplication(data) {
+      const apps = JSON.parse(localStorage.getItem('applications') || '[]');
       apps.push(data);
-      localStorage.setItem('applications',JSON.stringify(apps));
+      localStorage.setItem('applications', JSON.stringify(apps));
     }
 
     // Submit -> send to Telegram
-    form.addEventListener('submit',e=>{
+    form.addEventListener('submit', e => {
       e.preventDefault();
-      const data=Object.fromEntries(new FormData(form).entries());
-      data._id='app_'+Date.now();
+
+      const submitBtn = form.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Submitting...";
+
+      const data = Object.fromEntries(new FormData(form).entries());
+      data._id = 'app_' + Date.now();
 
       // Format message
       const message = `
 📩 *New Admission Form Submission*
 --------------------------------
-Course:     👉      ${data.course}
-Reg No:     👉    ${data.regno}
-Enrol Date: 👉   ${data.enrolDate}
-Name:       👉    ${data.studentName}
-DOB:        👉  ${data.dob}
-Age:        👉      ${data.age}
-Religion:   👉  ${data.religion}
-Gender:     👉   ${data.gender}
-Category:   👉    ${data.category}
-Father:     👉   ${data.fatherName}
-Mother:     👉  ${data.motherName}
-Address:    👉  ${data.address}
-Mobile:     👉  ${data.mobile}
-Email:      👉   ${data.email}
-Aadhaar:    👉  ${data.aadhaar}
-Education:  👉   ${data.education}
-Experience: 👉   ${data.experience}
+Course:     👉 ${data.course}
+Reg No:     👉 ${data.regno}
+Enrol Date: 👉 ${data.enrolDate}
+Name:       👉 ${data.studentName}
+DOB:        👉 ${data.dob}
+Age:        👉 ${data.age}
+Religion:   👉 ${data.religion}
+Gender:     👉 ${data.gender}
+Category:   👉 ${data.category}
+Father:     👉 ${data.fatherName}
+Mother:     👉 ${data.motherName}
+Address:    👉 ${data.address}
+Mobile:     👉 ${data.mobile}
+Email:      👉 ${data.email}
+Aadhaar:    👉 ${data.aadhaar}
+Education:  👉 ${data.education}
+Experience: 👉 ${data.experience}
 `;
 
       // Send message to Telegram
@@ -242,33 +213,33 @@ Experience: 👉   ${data.experience}
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ chat_id: CHAT_ID, text: message, parse_mode: "Markdown" })
       })
-      .then(res=>res.json())
-      .then(r=>{
-        if(r.ok){
+      .then(res => res.json())
+      .then(r => {
+        if (r.ok) {
           saveApplication(data);
           showMessage('✅ Application submitted successfully and sent to Telegram!');
           form.reset();
-          photoPreview.innerHTML="";
-          signPreview.innerHTML="";
-        }else{
-          showMessage('❌ Failed to send to Telegram','red');
+        } else {
+          showMessage('❌ Failed to send to Telegram', 'red');
         }
       })
-      .catch(err=>{
+      .catch(err => {
         console.error(err);
-        showMessage('❌ Error sending to Telegram','red');
+        showMessage('❌ Error sending to Telegram', 'red');
+      })
+      .finally(() => {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Submit";
       });
     });
 
-    // Save locally without validation
-    saveLocal.addEventListener('click',()=>{
-      const data=Object.fromEntries(new FormData(form).entries());
-      data._id='local_'+Date.now();
+    // Save locally
+    saveLocal.addEventListener('click', () => {
+      const data = Object.fromEntries(new FormData(form).entries());
+      data._id = 'local_' + Date.now();
       saveApplication(data);
       showMessage('💾 Saved locally!');
       form.reset();
-      photoPreview.innerHTML="";
-      signPreview.innerHTML="";
     });
   </script>
 </body>
